@@ -11,31 +11,27 @@ My solutions in C to the Vietnamese exercise series “300 bài code thiếu nhi
 
 ## Exercises
 
-| Folder | File | Topic |
-|--------|------|-------|
-| `bai0` | `A+B-C.c` | A + B - C |
-| `bai1` | `pheptoancong.c` | Addition |
-| `bai2` | `pheptoantru.c` | Subtraction |
-| `bai3` | `pheptoannhan.c` | Multiplication |
-| `bai4` | `pheptoanchia.c` | Division |
-| `bai5` | `luythua.c` | Exponentiation |
+| No. | File | Topic |
+|-----|------|-------|
+| 000 | `01-basics/000_a_plus_b_minus_c.c` | A + B - C |
+| 001 | `01-basics/001_addition.c` | Addition |
+| 002 | `01-basics/002_subtraction.c` | Subtraction |
+| 003 | `01-basics/003_multiplication.c` | Multiplication |
+| 004 | `01-basics/004_division.c` | Division |
+| 005 | `01-basics/005_power.c` | Exponentiation |
 
 ## Project Structure
 
 ```
 .
-├── bai0/
-│   └── A+B-C.c
-├── bai1/
-│   └── pheptoancong.c
-├── bai2/
-│   └── pheptoantru.c
-├── bai3/
-│   └── pheptoannhan.c
-├── bai4/
-│   └── pheptoanchia.c
-├── bai5/
-│   └── luythua.c
+├── 01-basics/
+│   ├── 000_a_plus_b_minus_c.c
+│   ├── 001_addition.c
+│   ├── 002_subtraction.c
+│   ├── 003_multiplication.c
+│   ├── 004_division.c
+│   └── 005_power.c
+├── .gitignore
 └── README.md
 ```
 
@@ -52,14 +48,14 @@ My solutions in C to the Vietnamese exercise series “300 bài code thiếu nhi
 git clone https://github.com/Thang-Tran-dev/300-bai-code-thieu-nhi.git
 cd 300-bai-code-thieu-nhi
 
-gcc -Wall -Wextra -std=c11 "bai0/A+B-C.c" -o "A+B-C" -lm
-./A+B-C          # On Windows (PowerShell): .\A+B-C.exe
+gcc -Wall -Wextra -std=c11 01-basics/001_addition.c -o addition -lm
+./addition          # On Windows (PowerShell): .\addition.exe
 ```
 
 ## Coding Conventions
 
-- One folder per exercise, named `baiN`
-- Name each source file after the problem it solves
+- Group exercises into folders by topic, named `NN-topic`
+- Name files `NNN_short_name.c`, in lowercase English
 - Start each file with a short description of the problem
 - Use meaningful variable names and consistent indentation
 - Compile without warnings
@@ -69,7 +65,7 @@ gcc -Wall -Wextra -std=c11 "bai0/A+B-C.c" -o "A+B-C" -lm
 Suggestions and improvements are welcome:
 
 1. Fork the repository
-2. Create a new branch (`git checkout -b fix/bai5`)
+2. Create a new branch (`git checkout -b fix/005-power`)
 3. Commit your changes
 4. Open a pull request
 
